@@ -1,7 +1,8 @@
 # kasa-family-apps.github.io
 
-This repository only hosts the KASA Mirror privacy policy page (English and Turkish):
+This repository hosts the privacy policy pages of KASA Family Apps products. Each product has its own folder: `<product>/privacy/index.html`.
 
-https://kasa-family-apps.github.io/kasa-mirror/privacy/
+- KASA Password Manager (English, Turkish and German): https://kasa-family-apps.github.io/kasa-password-manager/privacy/
+- KASA Mirror (English and Turkish): https://kasa-family-apps.github.io/kasa-mirror/privacy/
 
 KASA Family Apps - contact: kasafamilyapps@gmail.com
